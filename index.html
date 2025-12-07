@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="main.css">
+
+</head>
+
+<body>
+    <div class="headingname">
+        <h1>Your do list in your place</h1>
+    </div>  
+    <div class="body">
+        <div class="wrapper">
+            <div class="rubbon">
+                <div class="activebtn"></div>
+                <button onclick="leftclick()" class="rubbonbutton" id="leftbtn">To be completed</button>
+                <button onclick="rightclick()" class="rubbonbutton" id="rightbtn">Completed</button>
+            </div>
+            <div class="content">
+                <div class="tobedonecontent">
+                    <div class="toplabel">
+                        <span id="availabletasks"class="availabletasks">Available Tasks: 0</span>
+                        <span class="date">24th Dec</span>
+                    </div>
+                        <ul class="tobedonelist">
+                            <li class="template">
+                                <button class="add2" >add something to do</button>
+                            </li>
+                        </ul>
+                        <div class="contentfooter">
+                            <botton class="markallcompleted">Mark all completed</botton>
+                            <button class="clearall todoclear" >Clear all</button>
+                        </div>
+                    </div>
+                    <div class="completedcontent">
+                    <div class="toplabel2">
+                        <span class="completedtasks" id="completedtasks">Completed Tasks: 0</span>
+                        <span class="date2">24th Dec</span>
+                    </div>
+                    <ul class="completedlist">
+                            <li class="template2">
+                                <span class="temptext">nothing here</span>
+                            </li>
+                        </ul>
+                        <div class="content2footer">
+                            <button class="unmark">Unmark all completed</button>
+                            <button class="clearall doneclear">Clear all</button>
+                        </div>
+                </div>
+                
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <button onclick="additem()" class="additem">+</button>
+        
+    </div>
+    <div class="overlay" id="overlay"></div>
+<div class="popup">
+        <textarea name="" placeholder="need to do something?? This place is all yours" id="inputitem"></textarea>
+        <button class="addin" onclick="addtolist()">Add</button>
+    </div>
+<script src="main.js"></script>
+</body>
+</html>
